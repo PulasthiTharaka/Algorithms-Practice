@@ -1,4 +1,4 @@
-# DSA Algorithms Practice
+# Algorithms Practice
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -34,6 +34,11 @@ Core data structures and algorithms written from scratch: data structures in Jav
 There is also a small [Python basics](python/basics/python_basics.py) warm-up.
 
 ## Getting started
+
+```bash
+git clone https://github.com/PulasthiTharaka/Algorithms-Practice.git
+cd Algorithms-Practice
+```
 
 **Java** (JDK 8 or later), from the `java` folder:
 
