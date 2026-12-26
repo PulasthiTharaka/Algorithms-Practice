@@ -9,6 +9,12 @@ Core data structures and algorithms written from scratch: data structures in Jav
 
 > Originally written in September and October 2021 as undergraduate practice. In 2026 the code was reorganised, several edge-case bugs were fixed, and tests were added for the Python part.
 
+## Features
+
+- Stack, queues, linked lists and a binary search tree in Java
+- Four sorting algorithms and binary search in Python
+- Runnable demos, tests for the Python part and a timing comparison
+
 ## Data structures (Java)
 
 | Structure | Source | Operations |
@@ -36,6 +42,13 @@ Core data structures and algorithms written from scratch: data structures in Jav
 Measured with the functions in this repository. Exact times depend on the computer.
 
 There is also a small [Python basics](python/basics/python_basics.py) warm-up.
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Data structures | Java, no libraries |
+| Algorithms and tests | Python, standard library only |
 
 ## Getting started
 
