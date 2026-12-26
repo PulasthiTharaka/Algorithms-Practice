@@ -31,6 +31,10 @@ Core data structures and algorithms written from scratch: data structures in Jav
 | Quick sort | [`quick_sort.py`](python/sorting/quick_sort.py) | O(n log n) | O(n²) |
 | Binary search | [`binary_search.py`](python/searching/binary_search.py) | O(log n) | O(log n) |
 
+![Line chart of sorting time by list size: bubble, selection and insertion sort rise steeply while quick sort stays near zero](docs/images/sorting-times.png)
+
+Measured with the functions in this repository. Exact times depend on the computer.
+
 There is also a small [Python basics](python/basics/python_basics.py) warm-up.
 
 ## Getting started
